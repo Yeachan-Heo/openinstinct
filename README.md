@@ -166,6 +166,10 @@ bun scripts/docs-screenshots.ts  # re-renders docs/assets/*.png against a mock d
 
 Group chats, voice, tapbacks as commands, multiple owners, remote access, SIP off.
 
+## Contact
+
+Questions, partnerships or press: [contact@layofflabs.com](mailto:contact@layofflabs.com)
+
 ## License
 
 Source under this repository's license. `presence/` adapts technique from
